@@ -16,7 +16,7 @@ Github文件位置：chain33/system/mempool/
 
 > 下图就是各模块与mempool的消息交互图
 
-![mempool 模块交互逻辑图](https://public.33.cn/web/storage/upload/20190717/e50d3f6d985e4e5ffcc390190f4d6ead.png)
+![mempool 模块交互逻辑图](/33cn/chain33/wiki/resources/20190717/e50d3f6d985e4e5ffcc390190f4d6ead.png)
 
 > mempool与 blockchain的交互:
 

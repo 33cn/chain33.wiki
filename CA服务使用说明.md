@@ -69,7 +69,7 @@ ps -ef | grep -v grep | grep chain33-ca
 
 #### 3.1 用户身份证书
 用户在chain33联盟链发送交易交易前，先通过管理员在chain33-ca添加用户权限，用户再向chain33-ca申请身份证书，证书信息作为交易的一部分发送到区块链节点，节点通过chain33-ca提供的证书链校验用户证书的有效性。
-![证书使用](https://public.33.cn/web/storage/upload/20200910/890cec56a90a7cb4f5fb2758d3368934.png)
+![证书使用](/33cn/chain33/wiki/resources/20200910/890cec56a90a7cb4f5fb2758d3368934.png)
 
 #### 3.1.1 chain33配置
 
